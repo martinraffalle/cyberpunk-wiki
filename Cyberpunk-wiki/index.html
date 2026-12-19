@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<link rel="stylesheet" href="CSS/style.css">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="Icône cyberpunk au livre néon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Night City">
+<meta name="theme-color" content="#0a0a12">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-witdh, initial-scale=1">
+        <title>Night City Wiki</title>
+    </head>
+
+    <body>
+        <h1>Night City Wiki</h1>
+        
+        <div class="barre">
+            <input type = "text" id = "recherche" placeholder="Rechercher un objet...">
+            <select id = "filtre">
+                <option value="">Toutes les catégories</option>
+            </select>
+        </div>
+        
+        <div id="liste"></div>
+
+        <script src="JS/data.js"></script>
+        <script src="JS/app.js"></script>
+          <script>
+            if ("serviceWorker" in navigator) {navigator.serviceWorker.register("sw.js");}
+            </script>
+    </body>
+</html>
